@@ -94,7 +94,7 @@ ai-symphony-conductor/
 
 The app is deployed on **Netlify** with zero build steps (static site).
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/placeholder/deploy-status)](https://ai-symphony-conductor.netlify.app)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/58940957-fea8-4152-b0b7-980d75ed26d6/deploy-status)](https://ai-symphony-conductor.netlify.app)
 
 ---
 
