@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Symphony Conductor</title>
+    <link rel="stylesheet" href="style.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 AI Symphony Conductor</h1>
+            <p class="subtitle">Real-time Voice & Audio Analysis</p>
+        </header>
+
+        <div class="dashboard">
+            <div class="control-panel">
+                <button id="startBtn" class="btn btn-start">Start Listening</button>
+                <button id="stopBtn" class="btn btn-stop" disabled>Stop Listening</button>
+                <div id="status" class="status">Ready to listen</div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-label">Pitch Frequency</div>
+                    <div id="frequency" class="metric-value">-- Hz</div>
+                    <div class="metric-sublabel">Detected Frequency</div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-label">Volume Level</div>
+                    <div id="volume" class="metric-value">--%</div>
+                    <div class="volume-bar">
+                        <div id="volumeBar" class="volume-bar-fill"></div>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-label">Rhythm Stability</div>
+                    <div id="rhythm" class="metric-value">--</div>
+                    <div class="metric-sublabel">Timing Consistency</div>
+                </div>
+            </div>
+
+            <div class="visualization-section">
+                <h3>Live Waveform</h3>
+                <canvas id="waveform" width="800" height="200"></canvas>
+            </div>
+
+            <div class="feedback-section">
+                <h3>Real-time Feedback</h3>
+                <div id="feedback" class="feedback-container">
+                    <div class="feedback-message">Waiting for audio input...</div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with Web Audio API • No backend required • Works offline</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
